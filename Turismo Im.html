@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Turismo Imbabura</title>
+
+<style>
+* {margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body {background:#f8f9fa;color:#333}
+header {
+    background:linear-gradient(#0008,#0008),
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/Imbabura%20Volcano%2003.jpg");
+    background-size:cover;background-position:center;
+    color:white;text-align:center;padding:100px 20px;
+}
+header h1 {font-size:45px;margin-bottom:12px}
+nav {background:#1b4965;display:flex;justify-content:center;gap:25px;flex-wrap:wrap;padding:16px}
+.menu {position:relative}
+.menu a {color:white;text-decoration:none;font-weight:bold}
+.menu a:hover {color:#f4a261}
+.platos {
+    display:none;position:absolute;top:100%;left:0;
+    background:white;min-width:190px;padding:10px;
+    border-radius:6px;box-shadow:0 3px 10px #0003;z-index:10;
+}
+.platos p {padding:8px;color:#333;font-size:14px}
+.platos p:hover {background:#e9f5ee}
+.menu:hover .platos {display:block}
+section {padding:40px 8%}
+h2 {text-align:center;color:#1b4965;margin-bottom:25px}
+.buscador {display:block;margin:0 auto 25px;padding:12px;width:80%;max-width:450px;border:1px solid #ccc;border-radius:8px}
+.atractivos {display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.tarjeta {background:white;border-radius:12px;overflow:hidden;box-shadow:0 3px 10px #0002;transition:.3s}
+.tarjeta:hover {transform:translateY(-6px)}
+.tarjeta img {width:100%;height:190px;object-fit:cover}
+.contenido {padding:17px}
+.contenido h3 {color:#2d6a4f;margin-bottom:10px}
+.contenido p {line-height:1.5;margin-bottom:10px}
+.contenido a {display:inline-block;background:#2d6a4f;color:white;padding:9px 14px;border-radius:6px;text-decoration:none}
+.contenido a:hover {background:#1b4965}
+.experiencias {background:#e9f5ee}
+.gastronomia {background:#fff3e6}
+.consejos {background:#fff3e6;border-radius:12px;padding:25px;line-height:2}
+footer {background:#1b4965;color:white;text-align:center;padding:22px}
+#subir {position:fixed;bottom:20px;right:20px;background:#e07a5f;color:white;border:0;padding:13px;border-radius:50%;cursor:pointer;display:none}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Descubre Imbabura</h1>
+    <p>Un destino lleno de cultura, naturaleza y tradición</p>
+</header>
+
+<nav>
+    <div class="menu">
+        <a href="#Ibarra">Ibarra</a>
+        <div class="platos">
+            <p>Helados de paila</p><p>Arrope de mora</p><p>Nogadas</p><p>Empanadas de morocho</p>
+        </div>
+    </div>
+    <div class="menu">
+        <a href="#Otavalo">Otavalo</a>
+        <div class="platos">
+            <p>Yamor</p><p>Tortillas de papa</p><p>Cuy asado</p><p>Chicha</p>
+        </div>
+    </div>
+    <div class="menu">
+        <a href="#Cotacachi">Cotacachi</a>
+        <div class="platos">
+            <p>Carnes coloradas</p><p>Empanadas de morocho</p><p>Chicha de jora</p>
+        </div>
+    </div>
+    <div class="menu">
+        <a href="#AntonioAnte">Antonio Ante</a>
+        <div class="platos">
+            <p>Fritada de Atuntaqui</p><p>Cuy asado</p><p>Helados</p>
+        </div>
+    </div>
+    <div class="menu">
+        <a href="#Pimampiro">Pimampiro</a>
+        <div class="platos">
+            <p>Frutas de la zona</p><p>Productos agrícolas</p>
+        </div>
+    </div>
+    <div class="menu">
+        <a href="#Urcuqui">Urcuquí</a>
+        <div class="platos">
+            <p>Chicha de jora</p><p>Preparaciones con maíz</p>
+        </div>
+    </div>
+</nav>
+
+<section>
+    <h2>Bienvenidos a Imbabura</h2>
+    <p>Imbabura, conocida como la Tierra de los Lagos, es una provincia del norte del Ecuador. Se destaca por sus volcanes, lagunas, artesanías, cultura y gastronomía tradicional.</p>
+</section>
+
+<section id="cantones">
+<h2>Conoce sus seis cantones</h2>
+<input class="buscador" id="buscar" placeholder="Buscar un cantón...">
+
+<div class="atractivos">
+
+    <div class="tarjeta" id="Ibarra">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Laguna%20de%20Yaguarcocha.jpg" alt="Yahuarcocha">
+        <div class="contenido">
+            <h3>Ibarra</h3>
+            <p>Conocida como la Ciudad Blanca, destaca por su historia y la laguna de Yahuarcocha.</p>
+            <p><b>Gastronomía:</b> Helados de paila, arrope de mora, nogadas y empanadas de morocho.</p>
+            <a href="https://www.ibarra.gob.ec/" target="_blank">Conocer más</a>
+        </div>
+    </div>
+
+    <div class="tarjeta" id="Otavalo">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Otavalo%20Ecuador635.jpg" alt="Otavalo">
+        <div class="contenido">
+            <h3>Otavalo</h3>
+            <p>Famoso por su mercado artesanal, sus textiles y su cultura indígena.</p>
+            <p><b>Gastronomía:</b> Yamor, tortillas de papa, cuy asado y chicha.</p>
+            <a href="https://www.otavalo.gob.ec/" target="_blank">Conocer más</a>
+        </div>
+    </div>
+
+    <div class="tarjeta" id="Cotacachi">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cotacachi%20Ecuador%20827.jpg" alt="Cotacachi">
+        <div class="contenido">
+            <h3>Cotacachi</h3>
+            <p>Reconocido por sus artesanías de cuero y la hermosa laguna de Cuicocha.</p>
+            <p><b>Gastronomía:</b> Carnes coloradas, empanadas de morocho y chicha de jora.</p>
+            <a href="https://www.cotacachi.gob.ec/" target="_blank">Conocer más</a>
+        </div>
+    </div>
+
+    <div class="tarjeta" id="AntonioAnte">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Atuntaqui%20Ecuador.jpg" alt="Atuntaqui">
+        <div class="contenido">
+            <h3>Antonio Ante</h3>
+            <p>Conocido por su industria textil, comercio y tradiciones.</p>
+            <p><b>Gastronomía:</b> Fritada de Atuntaqui, cuy asado y helados.</p>
+            <a href="https://www.antonioante.gob.ec/" target="_blank">Conocer más</a>
+        </div>
+    </div>
+
+    <div class="tarjeta" id="Pimampiro">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Imbabura%20Ecuador%20859.jpg" alt="Pimampiro e Imbabura">
+        <div class="contenido">
+            <h3>Pimampiro</h3>
+            <p>Un lugar rodeado de naturaleza, agricultura y hermosos paisajes.</p>
+            <p><b>Gastronomía:</b> Frutas de la zona y productos agrícolas tradicionales.</p>
+            <a href="https://www.pimampiro.gob.ec/" target="_blank">Conocer más</a>
+        </div>
+    </div>
+
+    <div class="tarjeta" id="Urcuqui">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Aguas%20Termales%20Nangulvi%20%28Zona%20Intag%29%20-%20panoramio.jpg" alt="Aguas termales de Nangulví">
+        <div class="contenido">
+            <h3>Urcuquí</h3>
+            <p>Conocido por sus paisajes, aguas termales y riqueza natural.</p>
+            <p><b>Gastronomía:</b> Chicha de jora y preparaciones tradicionales con maíz.</p>
+            <a href="https://www.urcuqui.gob.ec/" target="_blank">Conocer más</a>
+        </div>
+    </div>
+
+</div>
+</section>
+
+<section class="gastronomia">
+<h2>Gastronomía típica de Imbabura</h2>
+<div class="atractivos">
+
+    <div class="tarjeta">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/HELADOS%20DE%20PAILA%20%2841560868404%29.jpg" alt="Helados de paila de Ibarra">
+        <div class="contenido">
+            <h3>Helados de paila</h3>
+            <p>Delicioso postre tradicional de Ibarra elaborado con jugos de frutas naturales.</p>
+        </div>
+    </div>
+
+    <div class="tarjeta">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fritada%20ecuatoriana.jpg" alt="Fritada">
+        <div class="contenido">
+            <h3>Fritada</h3>
+            <p>Carne de cerdo acompañada de mote, papas, tostado y otros ingredientes.</p>
+        </div>
+    </div>
+
+    <div class="tarjeta">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cuy%20asado.jpg" alt="Cuy asado">
+        <div class="contenido">
+            <h3>Cuy asado</h3>
+            <p>Plato tradicional andino que se sirve acompañado de papas y ensalada.</p>
+        </div>
+    </div>
+
+    <div class="tarjeta">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Asando%20Cuyes.jpg" alt="Preparación de cuyes">
+        <div class="contenido">
+            <h3>Tradición del cuy</h3>
+            <p>Una preparación tradicional presente en las celebraciones de Otavalo.</p>
+        </div>
+    </div>
+
+</div>
+</section>
+
+<section class="experiencias">
+<h2>Experiencias turísticas</h2>
+<div class="atractivos">
+
+    <div class="tarjeta">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Laguna%20Cuicocha%20Imbabura%20volcano%20seen%20from%20the%20entrance%20to%20the%20park.jpg" alt="Laguna Cuicocha">
+        <div class="contenido">
+            <h3>Naturaleza</h3>
+            <p>Visita lagunas, montañas, volcanes y hermosos paisajes.</p>
+        </div>
+    </div>
+
+    <div class="tarjeta">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Asando%20Cuyes.jpg" alt="Tradiciones de Otavalo">
+        <div class="contenido">
+            <h3>Cultura</h3>
+            <p>Conoce las tradiciones, artesanías y costumbres de sus pueblos.</p>
+        </div>
+    </div>
+
+    <div class="tarjeta">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/HELADOS%20DE%20PAILA%20%2841560868404%29.jpg" alt="Gastronomía">
+        <div class="contenido">
+            <h3>Gastronomía</h3>
+            <p>Descubre los sabores y platos típicos de la provincia.</p>
+        </div>
+    </div>
+
+</div>
+</section>
+
+<section>
+<h2>Consejos para tu viaje</h2>
+<div class="consejos">
+    <p>☀️ Lleva ropa cómoda para recorrer los atractivos turísticos.</p>
+    <p>📸 No olvides tu cámara para capturar los paisajes.</p>
+    <p>💧 Mantente hidratado durante tus recorridos.</p>
+    <p>🌿 Respeta la naturaleza y cuida los espacios turísticos.</p>
+    <p>🍽️ Disfruta de la gastronomía tradicional de cada cantón.</p>
+</div>
+</section>
+
+<footer>
+    <p>© 2026 Turismo Imbabura | Conoce, disfruta y vive nuestra provincia</p>
+</footer>
+
+<button id="subir" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+const buscar = document.getElementById("buscar");
+const tarjetas = document.querySelectorAll("#cantones .tarjeta");
+const boton = document.getElementById("subir");
+
+buscar.addEventListener("input", function() {
+    const texto = buscar.value.toLowerCase();
+    tarjetas.forEach(tarjeta => {
+        tarjeta.style.display = tarjeta.innerText.toLowerCase().includes(texto) ? "block" : "none";
+    });
+});
+
+window.addEventListener("scroll", function() {
+    boton.style.display = window.scrollY > 300 ? "block" : "none";
+});
+</script>
+
+</body>
+</html>
